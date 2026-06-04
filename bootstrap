@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Bootstrap Complete Example</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="#">
+                Tech Academy
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarMenu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse"
+                 id="navbarMenu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            Features
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            Pricing
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-6">
+
+                    <h1 class="display-4 fw-bold">
+                        Learn Web Development
+                    </h1>
+
+                    <p class="lead">
+                        Master HTML, CSS, Bootstrap,
+                        JavaScript and modern web development.
+                    </p>
+
+                    <button class="btn btn-primary btn-lg">
+                        Get Started
+                    </button>
+
+                    <button class="btn btn-outline-secondary btn-lg ms-2">
+                        Learn More
+                    </button>
+
+                </div>
+
+                <div class="col-lg-6 text-center">
+
+                    <img src="https://via.placeholder.com/600x400"
+                         class="img-fluid rounded"
+                         alt="Hero Image">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Features Section -->
+
+    <section class="py-5 bg-light">
+
+        <div class="container">
+
+            <h2 class="text-center mb-5">
+                Our Features
+            </h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+
+                    <div class="card h-100">
+
+                        <div class="card-body text-center">
+
+                            <h4 class="card-title">
+                                Live Classes
+                            </h4>
+
+                            <p class="card-text">
+                                Interactive sessions with
+                                practical coding examples.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <div class="card h-100">
+
+                        <div class="card-body text-center">
+
+                            <h4 class="card-title">
+                                Projects
+                            </h4>
+
+                            <p class="card-text">
+                                Build real-world applications
+                                and gain experience.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <div class="card h-100">
+
+                        <div class="card-body text-center">
+
+                            <h4 class="card-title">
+                                Certification
+                            </h4>
+
+                            <p class="card-text">
+                                Receive certification after
+                                successful completion.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Statistics Section -->
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <div class="row text-center">
+
+                <div class="col-md-3">
+
+                    <h2>500+</h2>
+
+                    <p>Students</p>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <h2>50+</h2>
+
+                    <p>Projects</p>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <h2>20+</h2>
+
+                    <p>Courses</p>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <h2>95%</h2>
+
+                    <p>Success Rate</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Pricing Section -->
+
+    <section class="py-5 bg-light">
+
+        <div class="container">
+
+            <h2 class="text-center mb-5">
+                Pricing Plans
+            </h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+
+                    <div class="card text-center">
+
+                        <div class="card-body">
+
+                            <h3>Basic</h3>
+
+                            <h4>$10</h4>
+
+                            <p>Beginner Access</p>
+
+                            <button class="btn btn-primary">
+                                Choose Plan
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <div class="card text-center border-primary">
+
+                        <div class="card-body">
+
+                            <h3>Standard</h3>
+
+                            <h4>$25</h4>
+
+                            <p>Most Popular Plan</p>
+
+                            <button class="btn btn-primary">
+                                Choose Plan
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <div class="card text-center">
+
+                        <div class="card-body">
+
+                            <h3>Premium</h3>
+
+                            <h4>$50</h4>
+
+                            <p>Advanced Access</p>
+
+                            <button class="btn btn-primary">
+                                Choose Plan
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Form -->
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <h2 class="text-center mb-4">
+                Contact Us
+            </h2>
+
+            <div class="row justify-content-center">
+
+                <div class="col-lg-6">
+
+                    <form>
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                Name
+                            </label>
+
+                            <input type="text"
+                                   class="form-control">
+
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                Email
+                            </label>
+
+                            <input type="email"
+                                   class="form-control">
+
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                Message
+                            </label>
+
+                            <textarea class="form-control"
+                                      rows="5"></textarea>
+
+                        </div>
+
+                        <button class="btn btn-success">
+                            Submit
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer class="bg-dark text-white text-center py-4">
+
+        <div class="container">
+
+            <p class="mb-0">
+                © 2026 Tech Academy. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
